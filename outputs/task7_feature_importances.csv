@@ -1,0 +1,55 @@
+feature,importance
+Source_Internet,0.14380824754642935
+Stock_Marktet_No,0.12473296571572302
+Stock_Marktet_Yes,0.09040120076917722
+age,0.07929815662962512
+Invest_Monitor_Daily,0.05986010379844638
+Gold,0.05360182279714476
+Duration_Less than 1 year,0.04504433161448694
+Mutual_Funds,0.04260388461292451
+Reason_Equity_Liquidity,0.033707865168539304
+Government_Bonds,0.03345879736954126
+Equity_Market,0.03100695875780912
+Invest_Monitor_Monthly,0.024415424207492258
+gender_Male,0.023389501234735047
+Reason_FD_Risk Free,0.02061781930073603
+gender_Female,0.01998495863997907
+Debentures,0.01945594087955762
+Expect_20%-30%,0.019292754893066602
+Reason_Bonds_Assured Returns,0.018533849222554806
+Reason_Bonds_Safe Investment,0.017659070624943582
+Expect_30%-40%,0.0131424259375109
+PPF,0.012437113162490373
+Avenue_Equity,0.00853915324738091
+Reason_Equity_Dividend,0.008193409737396375
+Fixed_Deposits,0.007578503410326569
+Reason_Equity_Capital Appreciation,0.0075174143597273
+Objective_Income,0.007067778180500163
+Factor_Risk,0.005436752446538661
+Duration_3-5 years,0.00535045478865705
+Avenue_Mutual Fund,0.005066606720762511
+Expect_10%-20%,0.004168176875679584
+Reason_Bonds_Tax Incentives,0.003365989382342277
+Purpose_Returns,0.002643754130865829
+Reason_FD_Fixed Returns,0.0020018080847216996
+Reason_Mutual_Fund Diversification,0.001766944545125045
+Duration_More than 5 years,0.0016209458845778877
+Objective_Capital Appreciation,0.0010572942111454244
+Reason_FD_High Interest Rates,0.0010420442189199043
+Duration_1-3 years,0.0005789016656580205
+Source_Financial Consultants,0.0005508752267611382
+What are your savings objectives?_Health Care,7.433308848679501e-17
+Avenue_Fixed Deposits,5.158697971961644e-17
+Avenue_Public Provident Fund,4.670796926845126e-17
+Invest_Monitor_Weekly,4.59040624591097e-17
+Source_Television,4.2080363330361676e-17
+Reason_Mutual_Tax Benefits,3.534417868656863e-17
+Factor_Returns,2.591459325330189e-17
+Reason_Mutual_Better Returns,2.128698731521228e-17
+What are your savings objectives?_Retirement Plan,2.0166972544689158e-17
+Purpose_Wealth Creation,1.7276395502201267e-17
+Objective_Growth,1.338920651420599e-17
+What are your savings objectives?_Education,9.730044485478894e-18
+Source_Newspapers and Magazines,4.9897664028096876e-18
+Purpose_Savings for Future,0.0
+Factor_Locking Period,0.0
