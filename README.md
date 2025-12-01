@@ -1,4 +1,4 @@
-<<<<<<< HEAD
+
 # 📊 Business Analytics Internship — Complete Project
 
 A structured analytics journey progressing through  
