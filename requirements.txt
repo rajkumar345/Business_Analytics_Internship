@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 pandas
 numpy
 matplotlib
@@ -5,3 +6,9 @@ seaborn
 scikit-learn
 scipy
 jupyter
+=======
+pandas==2.2.3
+matplotlib==3.9.2
+numpy==1.26.4
+jupyter==1.1.1
+>>>>>>> 2defd22fff639bde8dde95ae1c5ecea109617503
